@@ -60,7 +60,9 @@ The analysis supports differentiated actions such as VIP outreach for high-value
 
 ## Repository Contents
 
-The dashboard export, Python notebooks, source code, and Power BI project file are not uploaded yet. They will be added as the project files are organised for publication.
+- **[Python Notebook](notebooks/ecommerce_customer_retention_analysis.ipynb)** — data preparation, customer analysis, and churn modelling.
+- **[Dashboard PDF](dashboard/ecommerce_customer_retention_dashboard.pdf)** — exported dashboard views and findings.
+- **[Power BI File](powerbi/ecommerce_customer_retention_dashboard.pbix)** — interactive Power BI report.
 
 ## Data
 
