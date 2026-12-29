@@ -60,7 +60,7 @@ The analysis supports differentiated actions such as VIP outreach for high-value
 
 ## Repository Contents
 
-The dashboard reference is included in the `dashboard/` folder. Python notebooks, source code, and the Power BI project file will be added as the source files are organised for publication.
+The dashboard export, Python notebooks, source code, and Power BI project file are not uploaded yet. They will be added as the project files are organised for publication.
 
 ## Data
 
